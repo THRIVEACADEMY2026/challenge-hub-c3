@@ -28,13 +28,22 @@ a{color:var(--brand)}
 .logo .mk{width:26px;height:26px;border-radius:6px;object-fit:cover;display:block}
 .logo b{color:var(--brand)}
 .bar .rt{margin-left:auto;font-family:"Roboto",system-ui,sans-serif;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
-.hero{padding:40px 0 6px;text-align:center}
-.spark{font-family:"Roboto",system-ui,sans-serif;text-transform:uppercase;letter-spacing:3px;font-size:13px;font-weight:700;color:var(--cyan)}
-.hero h1{font-size:clamp(36px,7vw,68px);margin:8px 0 0;letter-spacing:-1px}
-.hero h1 .b{color:var(--brand)}
-.hero p{font-family:"Roboto",system-ui,sans-serif;color:var(--muted);font-size:clamp(15px,2vw,18px);max-width:56ch;margin:14px auto 0;font-style:italic}
-.livepill{display:inline-flex;align-items:center;gap:9px;margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-family:"Roboto",system-ui,sans-serif;font-size:13.5px;box-shadow:var(--shadow)}
-.livepill b{color:var(--navy)}.livepill .pulse{width:8px;height:8px;border-radius:50%;background:#e5484d}
+.hero{position:relative;overflow:hidden;text-align:center;padding:64px 0 56px;color:#fff;
+  background:radial-gradient(95% 130% at 50% -15%,#0d4a86 0%,#082c52 46%,#04203c 100%)}
+.hero .stars{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0}
+.hero .glow{position:absolute;left:50%;top:-40%;transform:translateX(-50%);width:680px;max-width:120%;height:420px;
+  background:radial-gradient(closest-side,rgba(24,139,246,.42),transparent 70%);filter:blur(10px);z-index:0;pointer-events:none}
+.hero .inner{position:relative;z-index:1}
+.spark{font-family:"Roboto",system-ui,sans-serif;text-transform:uppercase;letter-spacing:5px;font-size:13px;font-weight:700;color:#ffd98a}
+.spark .tw{display:inline-block;animation:tw 2.6s ease-in-out infinite}
+.spark .tw.b{animation-delay:1.3s}
+.hero h1{font-size:clamp(42px,8.5vw,80px);margin:12px 0 0;letter-spacing:-1.5px;color:#fff;text-shadow:0 2px 46px rgba(24,139,246,.55)}
+.hero h1 .b{background:linear-gradient(100deg,#8fe3ff,#e6f4ff 42%,#ffd98a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-family:"Roboto",system-ui,sans-serif;color:#c3d8ee;font-size:clamp(15px,2vw,19px);max-width:52ch;margin:16px auto 0}
+.livepill{display:inline-flex;align-items:center;gap:9px;margin-top:20px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:8px 15px;font-family:"Roboto",system-ui,sans-serif;font-size:13.5px;color:#eaf3fb;backdrop-filter:blur(4px)}
+.livepill b{color:#fff}.livepill .pulse{width:8px;height:8px;border-radius:50%;background:#ff6b6b;box-shadow:0 0 0 4px rgba(255,107,107,.25)}
+@keyframes tw{0%,100%{opacity:.45;transform:scale(.9)}50%{opacity:1;transform:scale(1.18)}}
+@media (prefers-reduced-motion:reduce){.spark .tw{animation:none}}
 .rail{position:sticky;top:58px;z-index:15;background:var(--ground);padding:18px 0 6px}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
 .tab{flex:0 0 auto;display:flex;flex-direction:column;gap:2px;min-width:106px;padding:11px 15px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;text-align:left}
@@ -96,12 +105,16 @@ footer{padding:26px 0 44px;color:var(--muted);font-size:12.5px;border-top:1px so
 <body>
 <header class="bar"><div class="wrap"><span class="logo"><img class="mk" src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/664695/THRIVE_FAVICON_CROP_4_FA.jpg" alt="Thrive Academy" width="26" height="26">THRIVE <b>ACADEMY</b></span><span class="rt">Book 5 Consults in 5 Days &middot; Aug 17-21</span></div></header>
 
-<section class="hero"><div class="wrap">
-  <div class="spark">&#10024; Revisit the Magic &#10024;</div>
-  <h1>Days 1-5 <span class="b">Replay</span></h1>
-  <p>Get the most out of each day's template by watching the training below, then complete your Quest.</p>
-  <div class="livepill"><span class="pulse"></span>Live daily <b>10:00am PT / 1:00pm ET</b> &middot; Aug 17-21</div>
-</div></section>
+<section class="hero">
+  <canvas class="stars" id="stars" aria-hidden="true"></canvas>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap inner">
+    <div class="spark"><span class="tw">&#10024;</span> Revisit the Magic <span class="tw b">&#10024;</span></div>
+    <h1>Days 1-5 <span class="b">Replay</span></h1>
+    <p>Step back into the room where it happened. Rewatch each day, do your Quest, and ride the momentum all the way to booked consults.</p>
+    <div class="livepill"><span class="pulse"></span>Live daily <b>10:00am PT / 1:00pm ET</b> &middot; Aug 17-21</div>
+  </div>
+</section>
 
 <div class="rail"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="Challenge days"></div></div></div>
 
@@ -171,6 +184,20 @@ function sel(i){var d=DAYS[i];[].forEach.call(tabs.children,function(c,j){c.setA
  g("qtitle").textContent=d.qtitle;g("qdesc").textContent=d.qdesc;g("qnum").textContent=d.qnum;
  g("qbtn").textContent=d.qbtn;g("qbtn").href=d.qurl;g("wbtn").textContent=d.wbtn;g("wbtn").href=d.wurl;g("wbtn2").href=d.wurl;}
 var ti=DAYS.findIndex(function(d){return d.today});sel(ti<0?1:ti);
+
+/* twinkling night sky in the hero */
+(function(){
+ var c=document.getElementById("stars");if(!c||!c.getContext)return;
+ var ctx=c.getContext("2d"),DPR=Math.min(2,window.devicePixelRatio||1),reduce=matchMedia("(prefers-reduced-motion:reduce)").matches,stars=[];
+ function make(w,h){stars=[];var n=Math.max(30,Math.round(w*h/8500));for(var i=0;i<n;i++)stars.push({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.5+.3,p:Math.random()*6.283,s:Math.random()*.9+.25,g:Math.random()<.12});}
+ function size(){var r=c.getBoundingClientRect();c.width=r.width*DPR;c.height=r.height*DPR;make(r.width,r.height);}
+ function draw(t){var w=c.width/DPR,h=c.height/DPR;ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,w,h);
+  for(var i=0;i<stars.length;i++){var s=stars[i];var tw=reduce?.75:(Math.sin(t/720*s.s+s.p)*.5+.5);
+   ctx.globalAlpha=.2+tw*.8;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,6.283);ctx.fillStyle=s.g?"#ffd98a":"#e2f0ff";ctx.fill();
+   if(s.g){ctx.globalAlpha=(.2+tw*.8)*.5;ctx.beginPath();ctx.arc(s.x,s.y,s.r*2.6,0,6.283);ctx.fillStyle="#ffd98a";ctx.fill();}}
+  ctx.globalAlpha=1;if(!reduce)requestAnimationFrame(draw);}
+ size();window.addEventListener("resize",size);reduce?draw(0):requestAnimationFrame(draw);
+})();
 </script>
 </body>
 </html>
