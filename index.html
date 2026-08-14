@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Days 1-5 Replay | Book 5 Consults in 5 Days Challenge</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Watch the Days 1-5 replays, get today's Quest, and grab your Playbook.">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#188bf6;--brand-deep:#0f6fd6;--cyan:#00aeef;--navy:#273557;--navy-deep:#02357b;
+  --cta:#eb7a2e;--cta-deep:#d1671f;
+  --ground:#eef4f9;--card:#fff;--panel:#e9eff3;--line:#d7e3ec;--dash:#cde0ec;--ink:#1a2330;--muted:#6b7784;
+  --shadow:0 1px 2px rgba(39,53,87,.05),0 14px 34px rgba(39,53,87,.09);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Raleway","Helvetica Neue",Arial,system-ui,sans-serif;font-size:16px;line-height:1.55}
+h1,h2,h3{font-family:"Raleway",system-ui,sans-serif;font-weight:800;line-height:1.1;letter-spacing:-.2px;margin:0;color:var(--navy);text-wrap:balance}
+.data{font-family:"Roboto",system-ui,sans-serif}
+a{color:var(--brand)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.bar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;color:var(--navy);letter-spacing:.3px}
+.logo .mk{width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,var(--brand),var(--cyan))}
+.logo b{color:var(--brand)}
+.bar .rt{margin-left:auto;font-family:"Roboto",system-ui,sans-serif;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
+.hero{padding:40px 0 6px;text-align:center}
+.spark{font-family:"Roboto",system-ui,sans-serif;text-transform:uppercase;letter-spacing:3px;font-size:13px;font-weight:700;color:var(--cyan)}
+.hero h1{font-size:clamp(36px,7vw,68px);margin:8px 0 0;letter-spacing:-1px}
+.hero h1 .b{color:var(--brand)}
+.hero p{font-family:"Roboto",system-ui,sans-serif;color:var(--muted);font-size:clamp(15px,2vw,18px);max-width:56ch;margin:14px auto 0;font-style:italic}
+.livepill{display:inline-flex;align-items:center;gap:9px;margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-family:"Roboto",system-ui,sans-serif;font-size:13.5px;box-shadow:var(--shadow)}
+.livepill b{color:var(--navy)}.livepill .pulse{width:8px;height:8px;border-radius:50%;background:#e5484d}
+.rail{position:sticky;top:58px;z-index:15;background:var(--ground);padding:18px 0 6px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.tab{flex:0 0 auto;display:flex;flex-direction:column;gap:2px;min-width:106px;padding:11px 15px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;text-align:left}
+.tab .k{font-weight:800;color:var(--navy)}.tab .s{font-family:"Roboto",system-ui,sans-serif;font-size:11.5px;color:var(--muted)}
+.tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand)}
+.tab[aria-selected="true"] .k{color:#fff}.tab[aria-selected="true"] .s{color:#dcecff}
+.tab .today{align-self:flex-start;margin-top:3px;font-family:"Roboto",system-ui,sans-serif;font-size:10px;letter-spacing:1px;text-transform:uppercase;background:var(--cta);color:#fff;border-radius:4px;padding:1px 6px;font-weight:700}
+.panel{padding:22px 0 40px}
+.grid{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.pad{padding:20px}
+.videowrap{padding:14px}
+.video{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--panel);border:2px dashed var(--dash);display:flex;align-items:center;justify-content:center}
+.video .play{width:70px;height:70px;border-radius:50%;background:var(--brand);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(24,139,246,.4)}
+.video .play::after{content:"";border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:5px}
+.video .vlabel{position:absolute;left:16px;bottom:14px}
+.video .vlabel .k{font-family:"Roboto",system-ui,sans-serif;text-transform:uppercase;letter-spacing:1.5px;font-size:11px;font-weight:700;color:var(--brand)}
+.video .vlabel .t{font-weight:800;font-size:21px;color:var(--navy)}
+.replaymeta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line)}
+.replaymeta .data{font-family:"Roboto",system-ui,sans-serif;font-size:14px}
+.questhead{display:flex;align-items:center;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.badge{font-family:"Roboto",system-ui,sans-serif;text-transform:uppercase;letter-spacing:1.4px;font-size:11.5px;font-weight:700;color:#fff;background:var(--brand);padding:5px 10px;border-radius:6px}
+.card h2{font-size:23px}
+.steps{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:12px;font-family:"Roboto",system-ui,sans-serif;font-size:14.5px}
+.steps li{display:flex;gap:12px;align-items:flex-start}
+.steps .n{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px;margin-top:1px}
+.steps .n.cta{background:var(--cta)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:14.5px;border-radius:11px;padding:13px 20px;border:2px solid transparent;cursor:pointer;text-decoration:none;font-family:"Raleway",system-ui,sans-serif}
+.btn-cta{background:var(--cta);color:#fff;box-shadow:0 10px 22px rgba(235,122,46,.32)}
+.btn-blue{background:var(--brand);color:#fff}.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.notfb{margin-top:14px;font-size:13px;color:var(--muted);font-family:"Roboto",system-ui,sans-serif}
+.notfb a{color:var(--brand);text-decoration:underline;text-underline-offset:2px;font-weight:600}
+.side{display:flex;flex-direction:column;gap:16px}
+.lab{font-family:"Roboto",system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.summit{background:linear-gradient(160deg,var(--navy),var(--navy-deep));border:0;color:#fff}
+.summit .lab{color:var(--cyan)}.summit h3{color:#fff;font-size:21px;margin-top:6px}
+.summit p{font-family:"Roboto",system-ui,sans-serif;color:#c8d6e6;font-size:13.5px;margin:9px 0 0}
+.summit .price{font-family:"Roboto",system-ui,sans-serif;margin-top:12px;font-size:13px;color:#fff}.summit .price b{color:var(--cta);font-size:19px;font-weight:800}
+.mini p{font-family:"Roboto",system-ui,sans-serif}
+.notif{display:flex;gap:12px;align-items:center;font-family:"Roboto",system-ui,sans-serif}
+.notif .ic{flex:0 0 auto;width:40px;height:40px;border-radius:11px;background:var(--panel);display:flex;align-items:center;justify-content:center;font-size:20px}
+.community{background:var(--navy);color:#dce7f2}
+.community .wrap{display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:30px 20px}
+.community h2{color:#fff;font-size:25px}.community h2 .b{color:var(--cyan)}
+.community p{font-family:"Roboto",system-ui,sans-serif;margin:8px 0 0;color:#aec3d8;max-width:52ch;font-size:14px}
+footer{padding:26px 0 44px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);font-family:"Roboto",system-ui,sans-serif;text-align:center}
+.dock{display:none}
+@media (max-width:820px){
+  .grid{grid-template-columns:1fr}
+  .panel{padding-bottom:96px}
+  .dock{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+  .dock a{display:flex;align-items:center;justify-content:center;width:100%;background:var(--cta);color:#fff;font-weight:800;border-radius:12px;padding:14px;text-decoration:none;box-shadow:0 8px 18px rgba(235,122,46,.32)}
+  .dock small{display:block;text-align:center;font-family:"Roboto",system-ui,sans-serif;font-size:10.5px;color:var(--muted);margin-top:5px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap"><span class="logo"><span class="mk"></span>THRIVE <b>ACADEMY</b></span><span class="rt">Book 5 Consults in 5 Days &middot; Aug 17-21</span></div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="spark">&#10024; Revisit the Magic &#10024;</div>
+  <h1>Days 1-5 <span class="b">Replay</span></h1>
+  <p>Get the most out of each day's template by watching the training below, then complete your Quest.</p>
+  <div class="livepill"><span class="pulse"></span>Live daily <b>10:00am PT / 1:00pm ET</b> &middot; Aug 17-21</div>
+</div></section>
+
+<div class="rail"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="Challenge days"></div></div></div>
+
+<section class="panel"><div class="wrap"><div class="grid">
+  <div>
+    <div class="card videowrap">
+      <div class="video"><div class="play" aria-hidden="true"></div><div class="vlabel"><div class="k" id="vk">Day 1 Replay</div><div class="t" id="vt">Name Your Consult</div></div></div>
+      <div class="pad replaymeta">
+        <div class="data"><strong id="rdate">Monday, Aug 17</strong> &middot; <span style="color:var(--muted)" id="rtheme">Theme: Name</span></div>
+        <div class="btnrow" style="margin:0"><a class="btn btn-blue" href="#" id="joinbtn">Join today's live</a><a class="btn btn-ghost" href="#" id="watchbtn">Watch the replay</a></div>
+      </div>
+    </div>
+    <div class="card pad" style="margin-top:16px">
+      <div class="questhead"><span class="badge">Today's Quest</span><h2 id="qtitle">Name your consult</h2></div>
+      <p class="data" style="color:var(--muted);margin:0" id="qdesc">Give your consult a compelling name that makes your ideal client lean in.</p>
+      <ol class="steps">
+        <li><span class="n">1</span><div>Watch today's replay above and grab your Playbook, both right here on this page.</div></li>
+        <li><span class="n cta">2</span><div>Head to the Day <span id="qnum">1</span> Quest post in the group and drop the link to your post for your Golden Ticket.</div></li>
+      </ol>
+      <div class="btnrow">
+        <a class="btn btn-cta" id="qbtn" href="https://giftfromthrive.com/day1" target="_blank" rel="noopener">Open the Day 1 Quest post</a>
+        <a class="btn btn-blue" id="wbtn" href="https://giftfromthrive.com/name" target="_blank" rel="noopener">Download the Playbook</a>
+      </div>
+      <p class="notfb">Not on Facebook? <a href="#" id="igbtn">Complete your Quest on Instagram instead</a> and we'll count it for your raffle tickets.</p>
+    </div>
+  </div>
+  <aside class="side">
+    <div class="card pad summit">
+      <span class="lab">Your next step</span><h3>The Client Attraction Summit</h3>
+      <p>3 days with Jesse and Sharla to build your Client Attraction Game Plan. Qualify through this Challenge and your ticket is our gift.</p>
+      <div class="price">Full Scholarship &middot; <b>$197</b> refundable deposit &middot; Sept 18-20</div>
+      <div class="btnrow"><a class="btn btn-cta" href="https://clientattractionsummit.com" target="_blank" rel="noopener">Claim your scholarship</a></div>
+    </div>
+    <div class="card pad mini"><span class="lab">Get your Playbook</span>
+      <p style="margin:8px 0 0;color:var(--muted);font-size:14px">Every day's workbook downloads straight from here. No ManyChat keyword, no waiting for the live.</p>
+      <div class="btnrow"><a class="btn btn-ghost" id="wbtn2" href="https://giftfromthrive.com/name" target="_blank" rel="noopener">Today's Playbook (PDF)</a></div>
+    </div>
+    <div class="card pad"><div class="notif"><div class="ic" aria-hidden="true">&#128276;</div><div><strong>Turn on group notifications</strong><div style="color:var(--muted);font-size:13.5px">So you never miss a live, a Quest, or a win.</div></div></div></div>
+  </aside>
+</div></div></section>
+
+<section class="community"><div class="wrap">
+  <div><h2>The group is where you <span class="b">do</span> the work.</h2>
+  <p>Post your Quest, share your wins, and cheer on the other coaches. Replays and Playbooks live here. Questions? DM your Challenge Concierge, we've got you.</p></div>
+  <a class="btn btn-cta" href="#" id="fbbtn">Join the Facebook group</a>
+</div></section>
+
+<footer><div class="wrap">Thrive Academy &middot; 6101 Gushee St. #4040, Felton, CA 95018 &middot; Book 5 Consults in 5 Days Challenge</div></footer>
+
+<div class="dock"><a href="https://clientattractionsummit.com" target="_blank" rel="noopener">Claim your $197 Summit scholarship</a><small>Refundable seat deposit &middot; full scholarship &middot; Sept 18-20</small></div>
+
+<script>
+var DAYS=[
+ {k:"Pre-Challenge",s:"Before Aug 17",today:false,vk:"Pre-Challenge",vt:"Get Set Up",rdate:"Before Monday, Aug 17",theme:"Meet the group",qtitle:"Get set up before Day 1",qdesc:"Join the private group, introduce yourself, and meet your Challenge Concierge.",qnum:"0",qbtn:"Join the Facebook group",qurl:"#",wbtn:"Pre-Challenge Quests",wurl:"#"},
+ {k:"Day 1",s:"Mon, Aug 17",today:true,vk:"Day 1 Replay",vt:"Name Your Consult",rdate:"Monday, Aug 17",theme:"Name",qtitle:"Name your consult",qdesc:"Give your consult a compelling name that makes your ideal client lean in.",qnum:"1",qbtn:"Open the Day 1 Quest post",qurl:"https://giftfromthrive.com/day1",wbtn:"Download the Playbook",wurl:"https://giftfromthrive.com/name"},
+ {k:"Day 2",s:"Tue, Aug 18",today:false,vk:"Day 2 Replay",vt:"Spark Intrigue",rdate:"Tuesday, Aug 18",theme:"Intrigue",qtitle:"Write your intrigue post",qdesc:"Post something that makes your people curious and ready to raise their hand.",qnum:"2",qbtn:"Open the Day 2 Quest post",qurl:"https://giftfromthrive.com/day2",wbtn:"Download the Playbook",wurl:"https://giftfromthrive.com/intrigue"},
+ {k:"Day 3",s:"Wed, Aug 19",today:false,vk:"Day 3 Replay",vt:"Build Trust",rdate:"Wednesday, Aug 19",theme:"Trust",qtitle:"Build trust with your story",qdesc:"Share the post that helps your ideal client trust that you can help them.",qnum:"3",qbtn:"Open the Day 3 Quest post",qurl:"https://giftfromthrive.com/day3",wbtn:"Download the Playbook",wurl:"https://giftfromthrive.com/trust"},
+ {k:"Day 4",s:"Thu, Aug 20",today:false,vk:"Day 4 Replay",vt:"Make the Invitation",rdate:"Thursday, Aug 20",theme:"Invitation",qtitle:"Make the invitation",qdesc:"Invite your people to a consult with a clear, warm ask.",qnum:"4",qbtn:"Open the Day 4 Quest post",qurl:"https://giftfromthrive.com/day4",wbtn:"Download the Playbook",wurl:"https://giftfromthrive.com/invitation"},
+ {k:"Day 5",s:"Fri, Aug 21",today:false,vk:"Day 5 Replay",vt:"Book Your Consults",rdate:"Friday, Aug 21",theme:"Success",qtitle:"Book your consults",qdesc:"Bring it home. Follow up, book your consults, and celebrate your wins.",qnum:"5",qbtn:"Open the Day 5 Quest post",qurl:"https://giftfromthrive.com/day5",wbtn:"Download the Playbook",wurl:"https://giftfromthrive.com/success"}
+];
+var tabs=document.getElementById("tabs");
+DAYS.forEach(function(d,i){var b=document.createElement("button");b.className="tab";b.setAttribute("role","tab");b.setAttribute("aria-selected",d.today?"true":"false");
+ b.innerHTML='<span class="k">'+d.k+'</span><span class="s">'+d.s+'</span>'+(d.today?'<span class="today">Today</span>':'');b.onclick=function(){sel(i)};tabs.appendChild(b);});
+function g(x){return document.getElementById(x)}
+function sel(i){var d=DAYS[i];[].forEach.call(tabs.children,function(c,j){c.setAttribute("aria-selected",j===i?"true":"false")});
+ g("vk").textContent=d.vk;g("vt").textContent=d.vt;g("rdate").textContent=d.rdate;g("rtheme").textContent="Theme: "+d.theme;
+ g("qtitle").textContent=d.qtitle;g("qdesc").textContent=d.qdesc;g("qnum").textContent=d.qnum;
+ g("qbtn").textContent=d.qbtn;g("qbtn").href=d.qurl;g("wbtn").textContent=d.wbtn;g("wbtn").href=d.wurl;g("wbtn2").href=d.wurl;}
+var ti=DAYS.findIndex(function(d){return d.today});sel(ti<0?1:ti);
+</script>
+</body>
+</html>
