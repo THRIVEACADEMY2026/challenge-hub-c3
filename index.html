@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="Watch the Days 1-5 replays, get today's Quest, and grab your Playbook.">
+<link rel="icon" href="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/664695/THRIVE_FAVICON_CROP_4_FA.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -24,7 +25,7 @@ a{color:var(--brand)}
 .bar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;align-items:center;gap:12px;height:58px}
 .logo{display:flex;align-items:center;gap:9px;font-weight:800;color:var(--navy);letter-spacing:.3px}
-.logo .mk{width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,var(--brand),var(--cyan))}
+.logo .mk{width:26px;height:26px;border-radius:6px;object-fit:cover;display:block}
 .logo b{color:var(--brand)}
 .bar .rt{margin-left:auto;font-family:"Roboto",system-ui,sans-serif;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
 .hero{padding:40px 0 6px;text-align:center}
@@ -93,7 +94,7 @@ footer{padding:26px 0 44px;color:var(--muted);font-size:12.5px;border-top:1px so
 </style>
 </head>
 <body>
-<header class="bar"><div class="wrap"><span class="logo"><span class="mk"></span>THRIVE <b>ACADEMY</b></span><span class="rt">Book 5 Consults in 5 Days &middot; Aug 17-21</span></div></header>
+<header class="bar"><div class="wrap"><span class="logo"><img class="mk" src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/664695/THRIVE_FAVICON_CROP_4_FA.jpg" alt="Thrive Academy" width="26" height="26">THRIVE <b>ACADEMY</b></span><span class="rt">Book 5 Consults in 5 Days &middot; Aug 17-21</span></div></header>
 
 <section class="hero"><div class="wrap">
   <div class="spark">&#10024; Revisit the Magic &#10024;</div>
@@ -122,7 +123,7 @@ footer{padding:26px 0 44px;color:var(--muted);font-size:12.5px;border-top:1px so
       </ol>
       <div class="btnrow">
         <a class="btn btn-cta" id="qbtn" href="https://giftfromthrive.com/day1" target="_blank" rel="noopener">Open the Day 1 Quest post</a>
-        <a class="btn btn-blue" id="wbtn" href="https://giftfromthrive.com/name" target="_blank" rel="noopener">Download the Playbook</a>
+        <a class="btn btn-blue" id="wbtn" href="https://thrive-downloads.s3.us-west-1.amazonaws.com/5DayChallenge/Day+1+Quest+Template.pdf" target="_blank" rel="noopener">Download the Playbook</a>
       </div>
       <p class="notfb">Not on Facebook? <a href="#" id="igbtn">Complete your Quest on Instagram instead</a> and we'll count it for your raffle tickets.</p>
     </div>
@@ -136,7 +137,7 @@ footer{padding:26px 0 44px;color:var(--muted);font-size:12.5px;border-top:1px so
     </div>
     <div class="card pad mini"><span class="lab">Get your Playbook</span>
       <p style="margin:8px 0 0;color:var(--muted);font-size:14px">Every day's workbook downloads straight from here. No ManyChat keyword, no waiting for the live.</p>
-      <div class="btnrow"><a class="btn btn-ghost" id="wbtn2" href="https://giftfromthrive.com/name" target="_blank" rel="noopener">Today's Playbook (PDF)</a></div>
+      <div class="btnrow"><a class="btn btn-ghost" id="wbtn2" href="https://thrive-downloads.s3.us-west-1.amazonaws.com/5DayChallenge/Day+1+Quest+Template.pdf" target="_blank" rel="noopener">Today's Playbook (PDF)</a></div>
     </div>
     <div class="card pad"><div class="notif"><div class="ic" aria-hidden="true">&#128276;</div><div><strong>Turn on group notifications</strong><div style="color:var(--muted);font-size:13.5px">So you never miss a live, a Quest, or a win.</div></div></div></div>
   </aside>
@@ -155,11 +156,11 @@ footer{padding:26px 0 44px;color:var(--muted);font-size:12.5px;border-top:1px so
 <script>
 var DAYS=[
  {k:"Pre-Challenge",s:"Before Aug 17",today:false,vk:"Pre-Challenge",vt:"Get Set Up",rdate:"Before Monday, Aug 17",theme:"Meet the group",qtitle:"Get set up before Day 1",qdesc:"Join the private group, introduce yourself, and meet your Challenge Concierge.",qnum:"0",qbtn:"Join the Facebook group",qurl:"#",wbtn:"Pre-Challenge Quests",wurl:"#"},
- {k:"Day 1",s:"Mon, Aug 17",today:true,vk:"Day 1 Replay",vt:"Name Your Consult",rdate:"Monday, Aug 17",theme:"Name",qtitle:"Name your consult",qdesc:"Give your consult a compelling name that makes your ideal client lean in.",qnum:"1",qbtn:"Open the Day 1 Quest post",qurl:"https://giftfromthrive.com/day1",wbtn:"Download the Playbook",wurl:"https://giftfromthrive.com/name"},
- {k:"Day 2",s:"Tue, Aug 18",today:false,vk:"Day 2 Replay",vt:"Spark Intrigue",rdate:"Tuesday, Aug 18",theme:"Intrigue",qtitle:"Write your intrigue post",qdesc:"Post something that makes your people curious and ready to raise their hand.",qnum:"2",qbtn:"Open the Day 2 Quest post",qurl:"https://giftfromthrive.com/day2",wbtn:"Download the Playbook",wurl:"https://giftfromthrive.com/intrigue"},
- {k:"Day 3",s:"Wed, Aug 19",today:false,vk:"Day 3 Replay",vt:"Build Trust",rdate:"Wednesday, Aug 19",theme:"Trust",qtitle:"Build trust with your story",qdesc:"Share the post that helps your ideal client trust that you can help them.",qnum:"3",qbtn:"Open the Day 3 Quest post",qurl:"https://giftfromthrive.com/day3",wbtn:"Download the Playbook",wurl:"https://giftfromthrive.com/trust"},
- {k:"Day 4",s:"Thu, Aug 20",today:false,vk:"Day 4 Replay",vt:"Make the Invitation",rdate:"Thursday, Aug 20",theme:"Invitation",qtitle:"Make the invitation",qdesc:"Invite your people to a consult with a clear, warm ask.",qnum:"4",qbtn:"Open the Day 4 Quest post",qurl:"https://giftfromthrive.com/day4",wbtn:"Download the Playbook",wurl:"https://giftfromthrive.com/invitation"},
- {k:"Day 5",s:"Fri, Aug 21",today:false,vk:"Day 5 Replay",vt:"Book Your Consults",rdate:"Friday, Aug 21",theme:"Success",qtitle:"Book your consults",qdesc:"Bring it home. Follow up, book your consults, and celebrate your wins.",qnum:"5",qbtn:"Open the Day 5 Quest post",qurl:"https://giftfromthrive.com/day5",wbtn:"Download the Playbook",wurl:"https://giftfromthrive.com/success"}
+ {k:"Day 1",s:"Mon, Aug 17",today:true,vk:"Day 1 Replay",vt:"Name Your Consult",rdate:"Monday, Aug 17",theme:"Name",qtitle:"Name your consult",qdesc:"Give your consult a compelling name that makes your ideal client lean in.",qnum:"1",qbtn:"Open the Day 1 Quest post",qurl:"https://giftfromthrive.com/day1",wbtn:"Download the Playbook",wurl:"https://thrive-downloads.s3.us-west-1.amazonaws.com/5DayChallenge/Day+1+Quest+Template.pdf"},
+ {k:"Day 2",s:"Tue, Aug 18",today:false,vk:"Day 2 Replay",vt:"Spark Intrigue",rdate:"Tuesday, Aug 18",theme:"Intrigue",qtitle:"Write your intrigue post",qdesc:"Post something that makes your people curious and ready to raise their hand.",qnum:"2",qbtn:"Open the Day 2 Quest post",qurl:"https://giftfromthrive.com/day2",wbtn:"Download the Playbook",wurl:"https://thrive-downloads.s3.us-west-1.amazonaws.com/5DayChallenge/Day+2+Quest+Template.pdf"},
+ {k:"Day 3",s:"Wed, Aug 19",today:false,vk:"Day 3 Replay",vt:"Build Trust",rdate:"Wednesday, Aug 19",theme:"Trust",qtitle:"Build trust with your story",qdesc:"Share the post that helps your ideal client trust that you can help them.",qnum:"3",qbtn:"Open the Day 3 Quest post",qurl:"https://giftfromthrive.com/day3",wbtn:"Download the Playbook",wurl:"https://thrive-downloads.s3.us-west-1.amazonaws.com/5DayChallenge/Day+3+Quest+Template.pdf"},
+ {k:"Day 4",s:"Thu, Aug 20",today:false,vk:"Day 4 Replay",vt:"Make the Invitation",rdate:"Thursday, Aug 20",theme:"Invitation",qtitle:"Make the invitation",qdesc:"Invite your people to a consult with a clear, warm ask.",qnum:"4",qbtn:"Open the Day 4 Quest post",qurl:"https://giftfromthrive.com/day4",wbtn:"Download the Playbook",wurl:"https://thrive-downloads.s3.us-west-1.amazonaws.com/5DayChallenge/Day+4+Quest+Template.pdf"},
+ {k:"Day 5",s:"Fri, Aug 21",today:false,vk:"Day 5 Replay",vt:"Book Your Consults",rdate:"Friday, Aug 21",theme:"Success",qtitle:"Book your consults",qdesc:"Bring it home. Follow up, book your consults, and celebrate your wins.",qnum:"5",qbtn:"Open the Day 5 Quest post",qurl:"https://giftfromthrive.com/day5",wbtn:"Download the Playbook",wurl:"https://thrive-downloads.s3.us-west-1.amazonaws.com/5DayChallenge/Day+5+Quest+Template.pdf"}
 ];
 var tabs=document.getElementById("tabs");
 DAYS.forEach(function(d,i){var b=document.createElement("button");b.className="tab";b.setAttribute("role","tab");b.setAttribute("aria-selected",d.today?"true":"false");
